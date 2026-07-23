@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pirámide Numérica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Pirámide Numérica</h1>
+    <p>Arrastra los números a la base de la pirámide. Luego escribe los números en las casillas superiores.</p>
+
+    <section class="tokens-row" aria-label="Números disponibles">
+      <div class="token" draggable="true" data-value="2">2</div>
+      <div class="token" draggable="true" data-value="4">4</div>
+      <div class="token" draggable="true" data-value="6">6</div>
+      <div class="token" draggable="true" data-value="8">8</div>
+    </section>
+
+    <section class="pyramid" aria-label="Pirámide numérica">
+      <div class="row base-row">
+        <div class="drop-slot" data-index="0"></div>
+        <div class="drop-slot" data-index="1"></div>
+        <div class="drop-slot" data-index="2"></div>
+        <div class="drop-slot" data-index="3"></div>
+      </div>
+      <div class="row">
+        <input class="upper-input" type="text" aria-label="Fila 3 casillas 1" maxlength="3">
+        <input class="upper-input" type="text" aria-label="Fila 3 casillas 2" maxlength="3">
+        <input class="upper-input" type="text" aria-label="Fila 3 casillas 3" maxlength="3">
+      </div>
+      <div class="row">
+        <input class="upper-input" type="text" aria-label="Fila 2 casillas 1" maxlength="3">
+        <input class="upper-input" type="text" aria-label="Fila 2 casillas 2" maxlength="3">
+      </div>
+      <div class="row top-row">
+        <input class="upper-input" id="top-input" type="text" aria-label="Cima de la pirámide" maxlength="3">
+      </div>
+    </section>
+
+    <div class="controls">
+      <button id="resetButton" type="button">Reiniciar intento</button>
+    </div>
+
+    <section class="reflection">
+      <h2>Reflexión</h2>
+      <label for="reflectionText">¿Por qué ordenaste los números así? ¿Crees que lograste la suma más grande posible arriba?</label>
+      <textarea id="reflectionText" rows="4" placeholder="Escribe tu respuesta aquí..."></textarea>
+      <button id="saveButton" type="button">Guardar este intento</button>
+    </section>
+
+    <section class="history">
+      <h2>Historial de intentos</h2>
+      <ul id="attemptsList"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
